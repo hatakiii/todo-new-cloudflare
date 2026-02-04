@@ -1,3 +1,4 @@
+//src/lib/apollo-client.ts
 import { ApolloClient, InMemoryCache, HttpLink } from "@apollo/client";
 
 export const client = new ApolloClient({
